@@ -1,0 +1,17 @@
+PMO OFFICE PROJECT PLAN
+
+Project Name: Office Asset Management
+
+Objective:
+To track and manage office inventory.
+
+Project Activities:
+1.Collect office asset details.
+2.Update inventory records.
+3.Verify asset allocation.
+4. Prepare monthly inventory reports.
+
+Project Status: In Progress
+
+Department: Project Management Office
+
